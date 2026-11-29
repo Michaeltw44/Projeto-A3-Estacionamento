@@ -1,4 +1,5 @@
 /* Der_Estacionamento: */
+Diagrama Entidade-Relacionamento (DER) do banco de dados do sistema de controle de estacionamento.
 
 CREATE TABLE Estacionamento (
     ID_Estacionamento INTEGER PRIMARY KEY,

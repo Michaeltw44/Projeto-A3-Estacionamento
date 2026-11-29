@@ -1,5 +1,5 @@
 
--- =====================================================
+-- ====================================================
 -- PROJETO A3 - CONTROLE DE ESTACIONAMENTO
 -- Arquivo: 01-schema.sql
 -- Banco de dados: SQLite
