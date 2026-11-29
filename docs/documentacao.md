@@ -261,7 +261,7 @@ O projeto vale 100 pontos, e o maior peso está nas consultas, porque elas mostr
 
 ### Nota individual
 
-A nota do grupo vale para todos os integrantes. O professor pode ajustar a nota de quem não tiver contribuição relevante no histórico do repositório e pode pedir uma breve explicação oral do projeto.
+A nota do grupo vale para todos os integrantes. O professor pode ajustar a nota de quem não tiver contribuição relevante no histórico do repositório e pode pedir uma breve explicação oral sobre  o projeto.
 
 ## Dúvidas frequentes
 
