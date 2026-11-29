@@ -2,12 +2,7 @@
 -- PROJETO A3 - CONTROLE DE ESTACIONAMENTO
 -- Arquivo: 03-consultas.sql
 -- As 17 consultas obrigatórias
--- Convenções:
---   * duração em segundos = strftime('%s', saida) - strftime('%s', entrada)
---   * horas cobradas (fração = hora cheia) = (segundos + 3599) / 3600  (divisão inteira)
---   * tarifa vigente em D = a de maior Data_Vigencia <= D
---   * contrato vigente em D = Data_inicio <= D AND (Data_fim IS NULL OR Data_fim >= D)
--- =====================================================
+
 
 PRAGMA foreign_keys = ON;
 
